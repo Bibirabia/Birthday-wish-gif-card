@@ -1,0 +1,48 @@
+body{
+    background-image: url(./background\ image.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+img{
+    filter: grayscale();
+    height: 350px;
+    width: 200px;
+    border-radius: 5%;
+    margin: 45px  10px 45px 10px;
+    cursor: pointer;
+    }
+    img:hover{
+        filter: none;
+    }
+.container{
+    display: flex;
+    justify-content: center;
+    color: aliceblue;
+    margin: 30px  10px 30px 10px;
+    
+}
+.wish{
+    background-color: #ffe2ff94;
+    text-align: center;
+    border-radius: 3%;
+    margin: 45px  70px 45px 10px;
+    padding: 39px;
+    cursor: pointer;
+    
+}
+h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   color: rgb(46, 2, 87);
+   font-size: 45px;
+}
+p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: black;
+    font-size: 18px;
+}
+h3{
+    color: rgb(41, 3, 77);
+    font-size: 30px;
+}
